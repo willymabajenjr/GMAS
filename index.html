@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GM Airconditioning Services</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav class="container">
+    <h2>GM Airconditioning</h2>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <h1>Cooling Your Comfort, Anytime!</h1>
+</section>
+
+<section id="services">
+  <div class="container">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="card">
+        <h3>Aircon Installation</h3>
+        <p>Professional installation for all types of air conditioning units.</p>
+      </div>
+      <div class="card">
+        <h3>Cleaning & Maintenance</h3>
+        <p>Regular cleaning to ensure efficient cooling and longer lifespan.</p>
+      </div>
+      <div class="card">
+        <h3>Repair Services</h3>
+        <p>Fast and reliable repair for all aircon issues.</p>
+      </div>
+      <div class="card">
+        <h3>Freon Charging</h3>
+        <p>Refilling refrigerant to restore cooling performance.</p>
+      </div>
+      <div class="card">
+        <h3>Troubleshooting</h3>
+        <p>Accurate diagnosis and solutions for system problems.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="container">
+    <h2>About Us</h2>
+    <p>
+      GM Airconditioning Services is a trusted provider of high-quality air conditioning solutions. 
+      We specialize in installation, maintenance, and repair services, ensuring comfort and efficiency 
+      for homes and businesses. Our team is composed of skilled technicians committed to delivering 
+      reliable and affordable services.
+    </p>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container">
+    <h2>Contact Us</h2>
+    <p>📞 Phone: <a href="tel:+639000000000">+63 900 000 0000</a></p>
+    <p>📧 Email: <a href="mailto:gmaircon@gmail.com">gmaircon@gmail.com</a></p>
+    <p>📍 Location: Philippines</p>
+    <a href="https://www.facebook.com" target="_blank" class="btn">Visit our Facebook</a>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2026 GM Airconditioning Services | All Rights Reserved</p>
+</footer>
+
+<script>
+  document.querySelectorAll('nav a').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      e.preventDefault();
+      document.querySelector(this.getAttribute('href')).scrollIntoView({
+        behavior: 'smooth'
+      });
+    });
+  });
+</script>
+
+</body>
+</html>
